@@ -65,7 +65,7 @@
 * As a recurring user I want to be able to edit my post.
   * When I'm on my `${profile}` or `/main-page` 
     * I can click on a EDIT-POST which routs me to the `new-post` with everything filled in.
-       * If I click SUBMIT CHANGEs button it takes me to '/main-page' to view all posts with my post changed.
+       * If I click SUBMIT CHANGES button it takes me to '/main-page' to view all posts with my post changed.
        * If I click CANCEL CHANGES button it takes me to '/main-page' without saving changes.
 
 
@@ -95,6 +95,17 @@
 
 
 # Like/Dislike
-* If I click LIKE POST button it adds a "like" to the post.
-       * If I click DISLIKE POST button it it adds a "dislike" to the post.
 
+### Like/Dislike POST
+* As a logged in user I want to be able to like/dislike a post.
+  * When I'm on `/main-page` page and viewing a certain post
+    * I can click LIKE POST button it adds a "like" to the post.
+    * If I click DISLIKE POST button it it adds a "dislike" to the post.
+        *If after 10 votes; if the ratio of dislikes:likes is > 75% the post is destroyed.
+
+### Like/Dislike COMMENT
+* As a logged in user I want to be able to like/dislike a comment.
+  * When I'm on `/main-page` page and viewing a certain comment
+    * I can click LIKE COMMENT button it adds a "like" to the comment.
+    * If I click DISLIKE COMMENT button it it adds a "dislike" to the comment.
+        *If after 10 votes; if the ratio of dislikes:likes is > 75% the comment is destroyed.
