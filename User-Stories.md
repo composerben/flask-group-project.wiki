@@ -8,7 +8,7 @@
 ### Register
 * As a new and incoming user, I want to be able to register for the website using a form.
   * When I'm on the `'/register'` page:
-    * I would like to be able to enter my username, email, password, location, and confirm password in a clear and easy-to-follow form.
+    * I would like to be able to enter my username, email, password, location, profile picture and confirm password in a clear and easy-to-follow form.
     * Upon creating my new profile I would like to be logged in && like to able to see the `/main-page` with my username up top as a confirmation.
   * When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
@@ -33,7 +33,41 @@
   * I will know that I am a Guest User because it will say WELCOME GUEST USER && the login as well as the signup options will be visible.
   * I will have a default location set up so that I may experience the site but only with viewing abilities.
 
-# Posts (FUNCTIONALITY OF PAGE)
+### 
+
+
+
+# Posts
+
+### Create Posts
+* As a recurring user I want to be able to create a post.
+  * When I'm on my `/new-post` page on 
+    * I can click on a CREATE-POST button it that takes me to `/main-page` page where I can create a post using a form.
+      * The form has title, picture, comment.
+      * If I click SUBMIT POST button it takes me to '/main-page' to view all posts.
+      * If I click CANCEL button it takes me to '/main-page' without saving changes.
+
+### View Posts
+* As a recurring user I want to be able to view my posts and all posts.
+  * When I'm on my `/main-page` page
+    * I can view all the posts made my everyone in my location.
+  * When I'm on my `/${profile}` page
+    * I can ONLY view my posts.
+
+### Delete Posts
+* As a recurring user I want to be able to delete my post.
+  * When I'm on my `${profile}` or `/main-page` 
+    * I can click on a DELTE-POST button it prompts a modal to confirm the deletion.
+       * If I click YES button it takes me to '/main-page' to view all posts with my post deleted.
+       * If I click NO button it takes me to '/main-page' without saving changes.
+
+### Edit Posts
+* As a recurring user I want to be able to edit my post.
+  * When I'm on my `${profile}` or `/main-page` 
+    * I can click on a EDIT-POST which routs me to the `new-post` with everything filled in.
+       * If I click SUBMIT CHANGEs button it takes me to '/main-page' to view all posts with my post changed.
+       * If I click CANCEL CHANGES button it takes me to '/main-page' without saving changes.
+
 
 ### 
 
@@ -45,7 +79,6 @@
     * I can click on a COMMENT button on a Post it drops down a textarea
     * I can also click on a POST button which when I click adds the comment to the current post.
        
-
 ### Delete Review
 ### Create Comment
 * As a logged in user I want to be able to delete a comment for a post.
@@ -60,31 +93,8 @@
        * If I click CANCEL button it restores the comment unedited.
 
 
-# Collections
 
-### Create Collection
-* As a recurring user I want to be able to create a collection of movies.
-  * When I'm on my `/${profile}` page on 
-    * I can click on a CREATE-COLLECTION button it that takes me to `/collection` page where I can create a collection using a form.
-       * If I click SUBMIT COLLECTION button it takes me to '/${profile}' to view my collections.
-       * If I click CANCEL button it takes me to '/${profile}' without saving changes.
-
-### Delete Collection
-* As a recurring user I want to be able to delete collection that I have created.
-  * When I'm on `/${profile}` page 
-    * I can click on a EDIT/DELETE button it that takes me to `/collection` page where I can EDIT my previous collection or DELETE it.
-       * If I click SUBMIT COLLECTION button it takes me to '/${profile}' to view changes
-       * If I click CANCEL button it takes me to '/${profile}' without saving changes.
-
-### Edit Collection
-* As a recurring user I want to be able to edit a collection that I have created.
-  * When I'm on `/${profile}` page 
-    * I can click on a EDIT/DELETE button it that takes me to `/collection` page where I can EDIT my previous review or DELETE it.
-       * If I click SUBMIT COLLECTION button it takes me to my '/${profile}' to view changes.
-       * If I click CANCEL button it takes me to '/${profile}' without saving changes.
-
-
-#Like/Dislike
+# Like/Dislike
 * If I click LIKE POST button it adds a "like" to the post.
        * If I click DISLIKE POST button it it adds a "dislike" to the post.
 
