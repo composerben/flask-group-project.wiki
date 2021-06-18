@@ -1,19 +1,21 @@
 # API Documentation / Backend Routes
 
 ## Posts
-* ```POST /api/post```
+* ```POST /api/posts```
     * Creates a new post
-* ```GET /api/post```
+* ```GET /api/posts```
     * Gets posts taking location into account
-* ```DELETE /api/post/:id```
+* ```DELETE /api/posts/:id```
     * Deletes a post
-* ```PUT /api/post/:id```
+* ```PUT /api/posts/:id```
     * Edits a post
 
 ## Comments
-* ```POST /api/new-comment```
+* ```POST /api/comments```
     * Creates a new comment
-* ```DELETE /api/comment/:id```
+* ```GET /api/comments```
+    * Creates a new comment
+* ```DELETE /api/comments/:id```
     * Deletes a comment
-* ```PUT /api/comment/:id```
+* ```PUT /api/comments/:id```
     * Edits a comment
