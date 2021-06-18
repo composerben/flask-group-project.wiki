@@ -14,7 +14,7 @@
 * ```POST /api/comments```
     * Creates a new comment
 * ```GET /api/comments```
-    * Gets comments from a post
+    * Gets comments from a given post
 * ```DELETE /api/comments/:id```
     * Deletes a comment
 * ```PUT /api/comments/:id```
