@@ -43,7 +43,7 @@
 * As a recurring user I want to be able to create a post.
   * When I'm on my `/new-post` page on 
     * I can click on a CREATE-POST button it that takes me to `/main-page` page where I can create a post using a form.
-      * The form has title, picture, comment.
+      * The form has title, picture, caption.
       * If I click SUBMIT POST button it takes me to '/main-page' to view all posts.
       * If I click CANCEL button it takes me to '/main-page' without saving changes.
 
