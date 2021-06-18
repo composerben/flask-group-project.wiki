@@ -19,3 +19,19 @@
     * Deletes a comment
 * ```PUT /api/comments/:id```
     * Edits a comment
+    
+## Likes/Hates for Comments
+* ```POST /api/comment_reaction```
+    * Creates a new like_hate for a comment
+* ```GET /api/comment_reaction```
+    * Gets likes and hates for a given comment
+* ```DELETE /api/comment_reaction/:id```
+    * Deletes a like/hate
+    
+## Likes/Hates for Posts
+* ```POST /api/post_reaction```
+    * Creates a new like_hate for a post
+* ```GET /api/post_reaction```
+    * Gets likes and hates for a given post
+* ```DELETE /api/post_reaction/:id```
+    * Deletes a like/hate
