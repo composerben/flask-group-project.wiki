@@ -15,6 +15,10 @@
 * Recommended based on location
 
 ### Bonus: location-based
+* Use latitude/longitude range
+* Localize the icons for like/dislike based on location
+* Localize images shown based on location
+* Localize messaging based on location
 
 ### Bonus: direct messaging
 
